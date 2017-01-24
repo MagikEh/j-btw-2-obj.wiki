@@ -1,4 +1,4 @@
-# jBTW2Obj
+jBTW2Obj
 
 This is an alteration fork of the [jMC2Obj](https://github.com/jmc2obj/j-mc-2-obj) project, it's built to have compatibility with the Better Than Wolves Mod.
 
